@@ -1,4 +1,3 @@
-<!-- eslint-disable-next-line vue/multi-word-component-names -->
 <template>
   <section class="banner">
     <div class="carrusel">
@@ -96,9 +95,11 @@ export default {
 }
 
 .carrusel-item img {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center center;
 }
 
 .overlay {

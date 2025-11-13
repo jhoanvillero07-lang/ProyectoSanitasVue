@@ -30,13 +30,13 @@ export default {
           texto: 'Estamos contigo en cada paso de tu atención médica.'
         },
         {
-          src: new URL('@/assets/appSanitas.jpg', import.meta.url).href,
+          src: new URL('@/assets/autorizacion.jpg', import.meta.url).href,
           alt: 'App Sanitas',
           titulo: 'Tu salud en tus manos',
           texto: 'Gestiona tus citas y servicios desde nuestra app.'
         },
         {
-          src: new URL('@/assets/SanitasOdontologia.jpg', import.meta.url).href,
+          src: new URL('@/assets/dentista.jpg', import.meta.url).href,
           alt: 'Odontología Sanitas',
           titulo: 'Cuidamos tu sonrisa',
           texto: 'Los mejores especialistas en salud oral a tu servicio.'
